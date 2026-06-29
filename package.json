@@ -1,0 +1,15 @@
+{
+  "name": "mafia-wars",
+  "version": "1.0.0",
+  "description": "Mafia Wars - online party game server",
+  "main": "mafia.js",
+  "scripts": {
+    "start": "node mafia.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
